@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  cursor: url(../img/cursor_auto.webp),auto;
+}
+
+.containt__registro{
+  background-image: url(../img/fondo_registro.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 10px 0;
+}
+
+.containt__registro form {
+  background-color: #fff;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  width: 95%;
+  text-align: center;
+  padding: 20px;
+  gap: 20px;
+  border-radius: 20px;
+  margin-top: 60px;
+}
+
+.form__logo {
+  width: 80px;
+  margin: auto;
+}
+
+.containt__registro h2 {
+  color: #0009;
+}
+
+hr {
+  color: #0009;
+}
+
+.containt__registro h3 {
+  color: #773344;
+  font-family: "Baloo2-Bold";
+}
+
+.containt__registro p {
+  color: #333;
+}
+
+.containt__registro input {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid #333;
+  outline: none;
+}
+
+.containt__registro input:focus {
+  border: #773344 solid 1px;
+}
+
+.politica__condiciones {
+  text-align: left;
+}
+
+.politica__condiciones a {
+  color: #48e;
+}
+
+.politica__condiciones a:hover {
+  cursor: url(../img/cursor_pointer.webp),pointer;
+}
+
+.politica__condiciones label {
+  cursor: url(../img/cursor_pointer.webp),pointer;
+}
+
+.containt__registro button {
+  margin: auto;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #773344;
+  color: #fff;
+}
+
+.containt__registro button:hover {
+  background-color: #D44D5C;
+  cursor: url(../img/cursor_pointer.webp),pointer;
+}
+
+.crear__cuenta {
+  color: #773344;
+  display: inline-block;
+  margin: auto;
+}
+
+.crear__cuenta:hover {
+  cursor: url(../img/cursor_pointer.webp), pointer;
+}
